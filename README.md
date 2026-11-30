@@ -1,29 +1,30 @@
 <div align="center">
 
-# Hi, I'm Aatif Raza 👋
+# Aatif Raza
 
-**Full-Stack & Mobile Engineer • EdTech SaaS, Real-Time VoIP & Edge Infrastructure**
+**Full-Stack & Mobile Systems Engineer**  
+EdTech SaaS Architecture | Real-Time VoIP & Telephony | Edge Infrastructure
 
-Building production-grade school ERP suites, mobile apps, real-time WebRTC voice gateways, and serverless edge architectures.
+Building production-grade school ERP suites, mobile applications, real-time WebRTC voice gateways, and serverless edge systems.
 
-[![Portal](https://img.shields.io/badge/Live_Portal-tapowan--school.pages.dev-0f172a?style=flat-square&logo=cloudflare&logoColor=white)](https://tapowan-school.pages.dev)
-[![Email](https://img.shields.io/badge/Email-aatifraza161%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:aatifraza161@gmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/aatifraza161-bit?style=flat-square&color=16a34a&logo=github)](https://github.com/aatifraza161-bit)
+[![Live Portal](https://img.shields.io/badge/Live_Portal-tapowan--school.pages.dev-0f172a?style=flat-square&logo=cloudflare&logoColor=white)](https://tapowan-school.pages.dev)
+[![Email](https://img.shields.io/badge/Email-aatifraza161%40gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=white)](mailto:aatifraza161@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/aatifraza161-bit?style=flat-square&color=0f172a&logo=github)](https://github.com/aatifraza161-bit)
 
 </div>
 
 ---
 
-### About Me
+### Overview
 
-- 🏫 **EdTech & SaaS Architecture**: Designing multi-tenant school management platforms combining **React 18** web portals, **React Native (Expo)** Android/iOS apps, and **Windows Desktop ERP** clients.
-- ⚡ **Edge-First Infrastructure**: Shipping zero-secret API gateways and static-plus-worker deployments on **Cloudflare Pages**, **Cloudflare Workers / KV / R2**, **Vercel**, and **Turso (libSQL)**.
-- 📞 **Real-Time Communication & AI**: Building **WebRTC VoIP** calling engines, **SIP/WebRTC AI Voicebots**, and automated **WhatsApp OTP & notification gateways** using Node.js and Baileys.
-- 🎯 **Operational Automation**: Engineering **50m geofenced attendance**, **face-recognition check-ins**, **UPI/thermal fee billing**, and **ID card / report card print studios**.
+- **EdTech & SaaS Architecture** — Designing multi-tenant school management platforms combining **React 18** web portals, **React Native (Expo)** mobile apps, and **Windows Desktop ERP** clients.
+- **Edge-First Infrastructure** — Shipping zero-secret API gateways and edge deployments on **Cloudflare Pages**, **Cloudflare Workers / KV / R2**, **Vercel**, and **Turso (libSQL)**.
+- **Real-Time Communication & AI** — Engineering **WebRTC VoIP** calling engines, **SIP/WebRTC AI Voicebots**, and automated **WhatsApp OTP & notification gateways** using Node.js and Baileys.
+- **Operational Automation** — Implementing **50m geofenced attendance**, **face-recognition check-ins**, **UPI/thermal fee billing**, and high-volume print workflows.
 
 ---
 
-### Core Tech Stack
+### Core Technology Stack
 
 **Frontend & Mobile**  
 ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -48,9 +49,9 @@ Building production-grade school ERP suites, mobile apps, real-time WebRTC voice
 
 ---
 
-### Featured Public Repositories
+### Selected Public Repositories
 
-| Repository | Focus | Stack |
+| Repository | Description | Primary Stack |
 | :--- | :--- | :--- |
 | [**tapowan-school-portal**](https://github.com/aatifraza161-bit/tapowan-school-portal) | Multi-tenant School ERP Portal, Android APK releases, Face Biometrics & AI Receptionist | JavaScript, React, Node.js |
 | [**groveg-whatsapp-gateway**](https://github.com/aatifraza161-bit/groveg-whatsapp-gateway) | Dedicated WhatsApp OTP & order notification service | Node.js, Express, Baileys |
@@ -61,16 +62,16 @@ Building production-grade school ERP suites, mobile apps, real-time WebRTC voice
 
 ---
 
-### Engineering Highlights
+### Architecture Highlights
 
-- **Zero-Secret Edge Proxy Architecture**: Keeps sensitive database credentials server-side behind Cloudflare Workers & Vercel API gateways while serving mobile and desktop clients seamlessly.
-- **Native Biometrics & Campus IoT**: Combines 512-D face embeddings, 50m hardware geofencing, live TV/Phone remote document printing, and thermal/UPI POS workflows.
-- **WhatsApp & Voice Automation**: Automates fee reminders, digital slip snapshots, OTP delivery, and multilingual WebRTC interactive calling.
+- **Zero-Secret Edge Proxy Architecture** — Keeps sensitive database credentials server-side behind Cloudflare Workers and Vercel API gateways while serving mobile and desktop clients reliably.
+- **Native Biometrics & Campus Systems** — Combines 512-D face embeddings, 50m hardware geofencing, live TV-to-Phone remote document printing, and thermal/UPI POS workflows.
+- **WhatsApp & Voice Automation** — Automates fee reminders, digital receipt snapshots, OTP delivery, and multilingual WebRTC interactive calling.
 
 ---
 
 <div align="center">
 
-<sub>Open to engineering collaborations on EdTech SaaS, Edge Infrastructure & Real-Time Communication Systems.</sub>
+<sub>Available for engineering collaboration on EdTech SaaS, Edge Infrastructure & Real-Time Communication Systems.</sub>
 
 </div>
